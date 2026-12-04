@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Kutumb" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#8E1B16</item>
+        <item name="colorPrimaryDark">#6E1411</item>
+        <item name="colorAccent">#E07A1F</item>
+        <item name="android:statusBarColor">#8E1B16</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">@color/cream</item>
+    </style>
+</resources>
